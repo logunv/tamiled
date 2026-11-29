@@ -1,8 +1,15 @@
 <head>
   <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+/*
     header {
       width: 100%;
-      background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); /* Elegant blue gradient */
+      background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
       color: white;
       padding: 5px 0px 10px 0px;
       -display: flex;
@@ -11,12 +18,12 @@
       -box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
       font-family: 'Fredoka', cursive, sans-serif;        
           text-align: center;
-      font-size: 30px;
+      --font-size: 30px;
     }
-
+*/
     .top-banner {
       width: 100%;
-      background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); /* Elegant blue gradient */
+      background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
       color: #ffffff;
       padding: 10px 20px;
       display: flex;
@@ -42,6 +49,29 @@
         //font-family: 'Fredoka', cursive, sans-serif;
         align: center;
     }   
+    .banner-nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 16px;
+      transition: color 0.3s ease;
+    } 
+        
+    .banner-nav a:hover {
+      color: #ffcc00;
+    } 
+
+    @media (max-width: 600px) {
+      .top-banner {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+      }
+      
+      .banner-nav a {
+        margin: 0 10px;
+      }
+    }
     .home {
       color:white !important;
     }
@@ -53,5 +83,9 @@
       <a href="index.html"><span class=home>Tamil</span><span>ED</span></a>
     </div>
     <div class="banner-title">Top Banner</div>
-    <nav class="banner-nav"></nav>
+    <nav class="banner-nav">
+        <a href="index.html">Home</a>
+        <a href="mailto:logunv@gmail.com">Contact</a>
+    </nav>
   </header>
+</body>
