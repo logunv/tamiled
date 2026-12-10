@@ -1,183 +1,183 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TamilED Education System</title>
-<style>
-    .table-container {
-      width: 100%;
-      max-width: 900px;
-      overflow-x: auto;
-      background: #ffffff;
-      border-radius: 12px;
-      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
-      border: 1px solid #e2e8f0;
-      margin: 0px 10px 20px 30px;
-    }
+    <style>
+      .table-container {
+        width: 100%;
+        max-width: 900px;
+        overflow-x: auto;
+        background: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+        border: 1px solid #e2e8f0;
+        margin: 0px 10px 20px 30px;
+      }
 
-    .custom-table {
-      width: 100%;
-      border-collapse: collapse;
-      text-align: left;
-      font-size: 0.95rem;
-    }
+      .custom-table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: left;
+        font-size: 0.95rem;
+      }
 
-    .custom-table thead {
-      background-color: #f1f5f9;
-      border-bottom: 2px solid #e2e8f0;
-    }
+      .custom-table thead {
+        background-color: #f1f5f9;
+        border-bottom: 2px solid #e2e8f0;
+      }
 
-    .custom-table th {
-      padding: 1rem 1.25rem;
-      font-weight: 600;
-      color: #475569;
-      text-transform: uppercase;
-      font-size: 0.75rem;
-      letter-spacing: 0.05em;
-    }
+      .custom-table th {
+        padding: 1rem 1.25rem;
+        font-weight: 600;
+        color: #475569;
+        text-transform: uppercase;
+        font-size: 0.75rem;
+        letter-spacing: 0.05em;
+      }
 
-    .custom-table td {
-      padding: 0.3rem 1.25rem;
-      border-bottom: 1px solid #f1f5f9;
-      color: #334155;
-      vertical-align:top;
-      line-height: 1.4;
-    }
+      .custom-table td {
+        padding: 0.3rem 1.25rem;
+        border-bottom: 1px solid #f1f5f9;
+        color: #334155;
+        vertical-align:top;
+        line-height: 1.4;
+      }
 
-    /* Alternating Row Colors */
-    .custom-table tbody tr:nth-child(even) {
-      background-color: #f8fafc;
-    }
+      /* Alternating Row Colors */
+      .custom-table tbody tr:nth-child(even) {
+        background-color: #f8fafc;
+      }
 
-    /* Row Hover Effect */
-    .custom-table tbody tr:hover {
-      background-color: #f1f5f9;
-      transition: background-color 0.15s ease-in-out;
-    }
+      /* Row Hover Effect */
+      .custom-table tbody tr:hover {
+        background-color: #f1f5f9;
+        transition: background-color 0.15s ease-in-out;
+      }
 
-    :root {
+      :root {
         --primary-color: #4f46e5;
         --primary-hover: #4338ca;
         --bg-color: #f3f4f6;
         --card-bg: #ffffff;
         --text-color: #1f2937;
         --border-color: #e5e7eb;
-    }
+      }
 
-    * {
+      * {
         box-sizing: border-box;
         margin: 0;
         padding: 0;
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    }
+      }
 
-    body {
+      body {
         background-color: var(--bg-color);
         color: var(--text-color);
         -padding: 20px;
-    background-image: url('images/background.jpg');        
-    }
+        background-image: url('images/background.jpg');        
+      }
 
-    .container {
+      .container {
         max-width: 1000px;
         margin: 0 auto;
-    background-color:white;
-    height: auto;
-    }
+        background-color:white;
+        height: auto;
+      }
 
-    header {
-    width: 100%;
-    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); /* Elegant blue gradient */
-    color: white;
-    padding: 5px 0px 10px 0px;
-    -display: flex;
-    justify-content: space-between;
-    align-items: center;
-    -box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    font-family: 'Fredoka', cursive, sans-serif;        
+      header {
+        width: 100%;
+        background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+        color: white;
+        padding: 5px 0px 10px 0px;
+        -display: flex;
+        justify-content: space-between;
+        align-items: center;
+        -box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        font-family: 'Fredoka', cursive, sans-serif;        
         text-align: center;
-    font-size: 30px;
-    }
+        font-size: 30px;
+      }
 
-    h1 {
+      h1 {
         color: var(--primary-color);
-    margin: 10px 0px 10px 10px;
-    font-size: 20px;
-    }
-    .subtext {
+        margin: 10px 0px 10px 15px;
+        font-size: 20px;
+      }
+      .subtext {
         margin-left: 40px;
         font-size: 0.95rem;
         --font-size:20px;
         margin-bottom: 10px;
-    }
-    .text {
+      }
+      .text {
         line-height: 1.5;
         margin: 5px 10px 5px 30px;
         --font-size:20px;
         font-size: 0.95rem;
-    }
-    ul {
+      }
+      ul {
         margin-left: 50px;
         --font-size:20px;
         font-size: 0.95rem;
         margin-bottom: 10px;
-    }
-    li {
+      }
+      li {
         margin-bottom: 5px;
-    }
+      }
 
 
 
-    @media (min-width: 768px) {
+      @media (min-width: 768px) {
         .controls {
             grid-template-columns: 1fr 1fr;
         }
         .full-width {
             grid-column: span 2;
         }
-    }
-    .close {
+      }
+      .close {
         padding: 20px 0px 20px;
         --font-size:20px;
         font-size: 0.95rem;
         color: green;
         text-align: center;
-    }
-    header {
-      width: 100%;
-      background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); /* Elegant blue gradient */
-      color: white;
-      padding: 5px 0px 10px 0px;
-      -display: flex;
-      justify-content: space-between;
-      align-items: center;
-      -box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-      font-family: 'Fredoka', cursive, sans-serif;        
-          text-align: center;
-      font-size: 30px;
-    }
+      }
+      header {
+        width: 100%;
+        background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); /* Elegant blue gradient */
+        color: white;
+        padding: 5px 0px 10px 0px;
+        -display: flex;
+        justify-content: space-between;
+        align-items: center;
+        -box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        font-family: 'Fredoka', cursive, sans-serif;        
+        text-align: center;
+        font-size: 30px;
+      }
 
-    .top-banner {
-      width: 100%;
-      background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); /* Elegant blue gradient */
-      color: #ffffff;
-      padding: 10px 20px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    }
-    .banner-brand {
-      font-size: 24px;
-      font-weight: 700;
-      letter-spacing: 1px;
-    } 
-    .banner-brand span {
-      color: #ffcc00;
-    }
-    .banner-title {
+      .top-banner {
+        width: 100%;
+        background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); /* Elegant blue gradient */
+        color: #ffffff;
+        padding: 10px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      }
+      .banner-brand {
+        font-size: 24px;
+        font-weight: 700;
+        letter-spacing: 1px;
+      } 
+      .banner-brand span {
+        color: #ffcc00;
+      }
+      .banner-title {
         color: #ffffff;
         text-decoration: none;
         font-size: 20px;
@@ -185,12 +185,12 @@
         justify-content: space-between;
         //font-family: 'Fredoka', cursive, sans-serif;
         align: center;
-    }   
-    .home {
-      color:white !important;
-    }
-  </style>
-</head>
+      }   
+      .home {
+        color:white !important;
+      }
+    </style>
+  </head>
 <body>
   <header class="top-banner">
     <div class="banner-brand"> 
