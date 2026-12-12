@@ -416,6 +416,7 @@
         if(pool.length <= 0) {
             const messageEl = document.getElementById('scramble-area');
             messageEl.innerText = 'All done!';
+			document.getElementById('answer-area').innerHTML = '';			
             messageEl.className = 'message correct';
             return;
         }
