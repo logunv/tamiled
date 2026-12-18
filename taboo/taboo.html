@@ -33,6 +33,16 @@
             margin: 0;
             padding: 0;
         }
+		h1 {
+			color: blue;
+			font-size: 28px;
+			border-bottom: 2px solid var(--primary);
+
+		}
+		h2 {
+			color: orange;
+			font-size: 22px;
+		}
 
         /* Top Title Bar */
         .top-bar {
@@ -347,6 +357,10 @@
     .home {
       color:white !important;
     }
+	.subtext {
+		color:blue;
+		text-align:left;
+	}
   </style>
 </head>
 <body>
@@ -409,8 +423,36 @@
 	    <button id="restartBtn" class="btn-start">Play Again</button>
 	  </div>
 	</div>
-	
 </div>
+<div class="game-container"">
+  <h1>Instructions</h1>
+  <h2>Facilitator</h2>
+  <div class=subtext>
+  The game will show a main word / phrase and 3 forbidden words / phrases. The game is to guess the main word.<p>
+	<ul>
+	<li>Do not show the game on the screen. <p></li>
+	<li>Divide the class into groups of 4 students. <p></li>
+	<li>Ask one student (the player) from a group to come to the front. <p></li> 
+	<li>Ask the player to give three questions related to the main word to his/her team and 
+		the team will guess the main word. <p></li>
+	<li>Rule: the player cannot use the forbidden words in the questions. Can't act out or show the object. 
+	It has to been only based on the words.</li>
+	</ul>
+	<p>
+	The game comes with some word list. You may upload your own words. Copy the word list in the same formtat: <p>
+		main-word: comma separated forbidden words.
+	<p>   
+  </div>
+  <h2>Player</h2>
+  <div class=subtext>
+	<ul>
+  	<li>Start the game. <p></li>
+	<li>It will show the main word and a list of forbidden words.<p></li>
+	<li>Give clues or ask questions to your team so they can guess the main word. You can't use the forbidden words.</li>
+	</ul>
+	</div>
+</div>
+
 
 <script>
     const wordlist = [
